@@ -21,9 +21,7 @@ I'm a developer from Germany focused on web development, automation, bots, embed
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- 🚀 Pushed 0 commits to `fix/doctor-live-progress-20261104` in [InvalidKaro/Raspberry-Bot](https://github.com/InvalidKaro/Raspberry-Bot)
-- 🔀 Opened PR [#14](https://github.com/InvalidKaro/Raspberry-Bot) in [InvalidKaro/Raspberry-Bot](https://github.com/InvalidKaro/Raspberry-Bot)
-- 🔀 Opened PR [#13](https://github.com/InvalidKaro/Raspberry-Bot) in [InvalidKaro/Raspberry-Bot](https://github.com/InvalidKaro/Raspberry-Bot)
+- No recent public GitHub activity found.
 <!--END_SECTION:activity-->
 
 ## Languages
